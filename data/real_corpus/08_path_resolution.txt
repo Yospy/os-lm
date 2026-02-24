@@ -1,0 +1,10 @@
+Path resolution starts from root for absolute paths and cwd for relative paths.
+Dot refers to current directory and dot-dot refers to parent directory.
+Multiple consecutive slashes typically collapse during lookup.
+Symbolic links can redirect traversal into unexpected directory trees.
+Canonicalization resolves symlinks and removes dot segments.
+Case sensitivity depends on filesystem configuration.
+Environment variables like HOME and PATH influence command lookup.
+Quoted variables prevent word splitting in shell expansions.
+Realpath style normalization helps compare paths reliably.
+Path safety checks should reject traversal outside allowed roots.

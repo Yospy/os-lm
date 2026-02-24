@@ -1,0 +1,10 @@
+Virtual memory gives each process an isolated address space.
+Pages map virtual addresses to physical memory frames.
+Demand paging loads data when a page fault occurs.
+Anonymous pages back heap and stack allocations.
+File-backed mappings support shared code and mapped IO.
+When memory pressure rises, inactive pages may be compressed or swapped.
+Excessive paging causes latency spikes and throughput collapse.
+Resident set size approximates active physical footprint.
+Copy-on-write reduces duplication after fork until writes occur.
+Memory limits and allocation patterns strongly affect training stability.

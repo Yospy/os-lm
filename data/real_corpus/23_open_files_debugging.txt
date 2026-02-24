@@ -1,0 +1,10 @@
+Open file leaks can exhaust descriptor limits under load.
+The soft limit controls per-process descriptor count at runtime.
+The hard limit sets an upper bound for soft limit increases.
+Network sockets and regular files both consume descriptors.
+Long-lived processes should close descriptors after use.
+Descriptor inheritance across exec can leak handles unexpectedly.
+Use lsof and proc metadata to identify leak growth trends.
+Instrument code paths that allocate and release descriptors.
+Alert on sustained descriptor growth before outage conditions.
+Resource leak tests should run in continuous integration.

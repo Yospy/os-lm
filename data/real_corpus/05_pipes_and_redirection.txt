@@ -1,0 +1,10 @@
+Pipelines stream data between commands without temporary files.
+A simple pipeline runs producer, transform, and consumer in sequence.
+Stdout and stderr redirection can be separated to preserve diagnostics.
+Append redirection keeps historical logs by extending existing files.
+Here-documents inject literal multi-line input into command stdin.
+Process substitution can expose command output as pseudo-file paths.
+Pipefail semantics in shells help surface upstream command failures.
+Buffered output may delay downstream visibility for long-running producers.
+tee duplicates output to both terminal and file for auditability.
+Stable pipeline design favors explicit error handling and quoting.

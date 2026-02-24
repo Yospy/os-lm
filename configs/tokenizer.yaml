@@ -1,0 +1,14 @@
+tokenizer:
+  model_type: unigram
+  vocab_size: 16000
+  character_coverage: 1.0
+  byte_fallback: true
+  special_tokens:
+    - <bos>
+    - <eos>
+    - <pad>
+    - <cmd>
+    - <explain>
+    - <simulate>
+    - <safe>
+    - <unsafe>

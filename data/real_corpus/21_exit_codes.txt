@@ -1,0 +1,10 @@
+Command exit status zero indicates success by convention.
+Non-zero status indicates error or unmet predicate conditions.
+Pipelines can mask upstream failures without pipefail settings.
+set e stops scripts on command failure in many shell contexts.
+set u treats unbound variables as errors.
+Traps can run cleanup logic on exit or interruption.
+Subshells isolate side effects and status propagation.
+Return codes should map to actionable operator outcomes.
+Consistent error semantics simplify automation and retries.
+Script reliability depends on explicit handling of expected failures.

@@ -1,0 +1,10 @@
+Schedulers allocate CPU time slices across runnable tasks.
+Priority and niceness influence task selection order.
+Interactive systems favor low-latency response for foreground work.
+Batch workloads prefer throughput and sustained utilization.
+Context switches preserve task state and incur overhead.
+CPU affinity can reduce cache misses for hot worker threads.
+Run queue growth indicates oversubscription or blocking imbalance.
+Realtime classes exist for strict latency constraints.
+Use top or similar tools to inspect user, system, and idle fractions.
+Capacity planning should account for background daemons and build jobs.

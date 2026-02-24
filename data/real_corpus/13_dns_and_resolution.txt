@@ -1,0 +1,10 @@
+Name resolution maps hostnames to IP addresses.
+Resolvers consult local files, caches, and configured name servers.
+The hosts file can override DNS results for local testing.
+TTL controls how long cached records are reused.
+A and AAAA records represent IPv4 and IPv6 addresses.
+CNAME records create aliases that point to canonical names.
+NXDOMAIN indicates that a queried name does not exist.
+Split-horizon DNS can return different answers by network.
+Resolution latency can dominate startup time for distributed services.
+Use dig-like tooling to inspect authority, answers, and cache behavior.

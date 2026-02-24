@@ -1,0 +1,10 @@
+Safe file operations prioritize predictability and recoverability.
+Use explicit absolute paths for destructive commands.
+Validate target paths before recursive deletion.
+Prefer mv to temporary backup names before overwrite operations.
+cp with preserve flags keeps mode and timestamp metadata.
+rsync dry-run previews synchronized file changes.
+Atomic rename patterns prevent partial update visibility.
+Lock files can coordinate writers in shared directories.
+Idempotent scripts tolerate retries after partial failures.
+Operational safety improves when commands are logged before execution.

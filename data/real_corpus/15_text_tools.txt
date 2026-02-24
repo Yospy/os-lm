@@ -1,0 +1,10 @@
+grep searches text streams with literal or regular-expression patterns.
+sed performs stream edits such as substitution and line selection.
+awk evaluates pattern-action programs over structured text fields.
+cut extracts fixed columns or delimiter-separated fields.
+sort and uniq normalize and aggregate repetitive records.
+head and tail inspect bounded prefixes and suffixes quickly.
+wc summarizes line, word, and byte counts.
+Composing small tools is often faster than writing ad hoc scripts.
+Locale can affect sorting and character classification behavior.
+Prefer explicit delimiters to avoid parsing ambiguity.

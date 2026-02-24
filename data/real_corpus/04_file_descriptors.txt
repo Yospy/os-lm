@@ -1,0 +1,10 @@
+A file descriptor is a small integer index into the open file table.
+Descriptor zero is standard input, one is standard output, and two is standard error.
+Redirection operators update descriptor targets before command execution.
+Two greater-than one sends stderr to current stdout target.
+Exec can create persistent redirections within a shell script.
+Pipes connect stdout of one command to stdin of the next command.
+Descriptors are inherited across fork unless marked close-on-exec.
+Leaked descriptors can keep files open and block resource release.
+Use lsof to inspect descriptor ownership and path bindings.
+Understand descriptor flow to debug silent command failures.

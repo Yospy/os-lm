@@ -1,0 +1,10 @@
+An inode stores file metadata and points to data blocks.
+Hard links are multiple directory entries referencing the same inode.
+Deleting one hard link does not remove data while link count remains positive.
+Symbolic links store a pathname and are resolved at lookup time.
+Dangling symlinks reference missing targets and break path traversal.
+Hard links usually cannot span filesystems.
+Symlink resolution can be relative to link location.
+Use stat output to compare inode numbers and link counts.
+Recursive file operations should define symlink follow behavior explicitly.
+Safe tooling avoids unintended traversal through attacker-controlled links.

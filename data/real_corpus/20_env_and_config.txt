@@ -1,0 +1,10 @@
+Environment variables configure behavior without code changes.
+A process receives environment data at startup.
+Child processes inherit environment unless values are overridden.
+Configuration files support typed and versioned settings.
+Precedence rules must be documented across flags, env, and files.
+Missing required configuration should fail fast with clear messages.
+Default values should be conservative and production-safe.
+Secrets must not be committed to source repositories.
+Command wrappers can set env consistently for repeatable workflows.
+Configuration drift is reduced by explicit startup manifests.

@@ -1,0 +1,10 @@
+Structured logs encode fields for reliable machine parsing.
+Timestamps should include timezone or UTC normalization.
+Severity levels separate routine diagnostics from incidents.
+Correlation ids link related events across services.
+Log rotation prevents disk exhaustion from unbounded growth.
+Sensitive values must be redacted before emission.
+Sampling controls volume for high-frequency events.
+Centralized aggregation simplifies search and retention policy enforcement.
+Alerting should target user-visible failures and saturation indicators.
+Logging design should support both debugging and compliance use cases.

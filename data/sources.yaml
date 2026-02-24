@@ -1,0 +1,73 @@
+sources:
+  - name: 01_process_lifecycle
+    path: ./data/real_corpus/01_process_lifecycle.txt
+    license: MIT
+  - name: 02_signals_and_handlers
+    path: ./data/real_corpus/02_signals_and_handlers.txt
+    license: MIT
+  - name: 03_job_control
+    path: ./data/real_corpus/03_job_control.txt
+    license: MIT
+  - name: 04_file_descriptors
+    path: ./data/real_corpus/04_file_descriptors.txt
+    license: MIT
+  - name: 05_pipes_and_redirection
+    path: ./data/real_corpus/05_pipes_and_redirection.txt
+    license: MIT
+  - name: 06_permissions_and_umask
+    path: ./data/real_corpus/06_permissions_and_umask.txt
+    license: MIT
+  - name: 07_links_and_inodes
+    path: ./data/real_corpus/07_links_and_inodes.txt
+    license: MIT
+  - name: 08_path_resolution
+    path: ./data/real_corpus/08_path_resolution.txt
+    license: MIT
+  - name: 09_filesystem_layout
+    path: ./data/real_corpus/09_filesystem_layout.txt
+    license: MIT
+  - name: 10_virtual_memory
+    path: ./data/real_corpus/10_virtual_memory.txt
+    license: MIT
+  - name: 11_cpu_scheduling
+    path: ./data/real_corpus/11_cpu_scheduling.txt
+    license: MIT
+  - name: 12_socket_basics
+    path: ./data/real_corpus/12_socket_basics.txt
+    license: MIT
+  - name: 13_dns_and_resolution
+    path: ./data/real_corpus/13_dns_and_resolution.txt
+    license: MIT
+  - name: 14_shell_quoting
+    path: ./data/real_corpus/14_shell_quoting.txt
+    license: MIT
+  - name: 15_text_tools
+    path: ./data/real_corpus/15_text_tools.txt
+    license: MIT
+  - name: 16_find_and_xargs
+    path: ./data/real_corpus/16_find_and_xargs.txt
+    license: MIT
+  - name: 17_archives_and_compression
+    path: ./data/real_corpus/17_archives_and_compression.txt
+    license: MIT
+  - name: 18_service_operations
+    path: ./data/real_corpus/18_service_operations.txt
+    license: MIT
+  - name: 19_logging_practices
+    path: ./data/real_corpus/19_logging_practices.txt
+    license: MIT
+  - name: 20_env_and_config
+    path: ./data/real_corpus/20_env_and_config.txt
+    license: MIT
+  - name: 21_exit_codes
+    path: ./data/real_corpus/21_exit_codes.txt
+    license: MIT
+  - name: 22_posix_script_patterns
+    path: ./data/real_corpus/22_posix_script_patterns.txt
+    license: MIT
+  - name: 23_open_files_debugging
+    path: ./data/real_corpus/23_open_files_debugging.txt
+    license: MIT
+  - name: 24_safe_file_ops
+    path: ./data/real_corpus/24_safe_file_ops.txt
+    license: MIT

@@ -1,0 +1,4 @@
+pwd prints the current working directory.
+ls -la lists files including hidden ones.
+grep -R pattern path searches recursively.
+find . -name "*.log" finds log files in current tree.

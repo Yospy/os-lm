@@ -1,0 +1,10 @@
+Unix permissions are modeled with read, write, and execute bits.
+Bits apply independently to owner, group, and others.
+Directories require execute permission for traversal.
+New file modes are reduced by the process umask.
+A umask of zero two two yields files not writable by group and others.
+chmod supports symbolic and octal forms for deterministic updates.
+chown and chgrp alter ownership and group association.
+Setuid and setgid bits influence execution identity and group behavior.
+World-writable paths increase risk unless sticky bit protections are used.
+Least-privilege defaults reduce accidental data exposure.

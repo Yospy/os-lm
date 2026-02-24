@@ -1,0 +1,10 @@
+System configuration is commonly stored under etc.
+Executable binaries are usually located in bin and usr bin paths.
+Variable state and logs are commonly stored under var.
+Temporary files are placed under tmp with cleanup policies.
+Home directories contain per-user configuration and project data.
+Mount points join multiple filesystems into a single hierarchy.
+Read-only system partitions can protect base runtime assets.
+Filesystem quotas constrain usage for users or groups.
+Use df and du to observe capacity and growth trends.
+Layout awareness improves backup and restore planning.

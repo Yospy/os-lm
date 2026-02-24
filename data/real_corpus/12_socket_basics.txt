@@ -1,0 +1,10 @@
+Sockets are endpoints for inter-process communication over networks.
+A server binds a local address and listens for incoming connections.
+Clients connect to server address and port pairs.
+TCP provides ordered reliable streams with flow control.
+UDP provides datagrams with lower overhead but no delivery guarantees.
+Loopback addresses keep traffic local to the host.
+Ephemeral ports are assigned for outbound client sockets.
+Timeouts prevent dead connections from stalling request handlers.
+Backlog limits pending accepts when traffic spikes.
+Network diagnostics start with route, dns, and port visibility checks.

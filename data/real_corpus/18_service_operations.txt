@@ -1,0 +1,10 @@
+Service supervision keeps long-running processes alive.
+Unit definitions specify command, restart policy, and dependencies.
+Readiness checks gate traffic until initialization completes.
+Graceful shutdown windows allow cleanup before forced termination.
+Restart loops indicate crash faults or invalid runtime configuration.
+Configuration should separate secrets from executable code.
+Environment files provide deploy-time parameterization.
+Health endpoints expose liveness and dependency state.
+Rolling restarts reduce blast radius during upgrades.
+Operational runbooks should include rollback commands and logs path.

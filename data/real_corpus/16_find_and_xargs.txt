@@ -1,0 +1,10 @@
+find traverses directory trees and filters by metadata predicates.
+Common predicates include name, type, mtime, and size.
+Exec can run commands on each matching path.
+Null-delimited output avoids breakage with spaces or newlines in names.
+xargs batches arguments to reduce process spawn overhead.
+Use print0 with xargs zero to preserve exact path boundaries.
+Depth-first traversal can be safer during destructive operations.
+Prune rules prevent recursion into large or irrelevant directories.
+Always dry-run with echo before mass modification commands.
+Deterministic predicates improve reproducibility in automation.

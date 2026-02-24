@@ -1,0 +1,10 @@
+Interactive shells manage foreground and background process groups.
+A foreground job receives terminal input and terminal-generated signals.
+Control-Z sends SIGTSTP to suspend the current foreground job.
+The bg builtin resumes a suspended job in the background.
+The fg builtin brings a background or suspended job to foreground.
+Shells track jobs with identifiers like percent one and percent two.
+nohup detaches a command from hangup signals on logout.
+disown removes jobs from shell tracking to avoid accidental signal fanout.
+Use jobs, ps, and pstree style tools to diagnose stuck pipelines.
+Job control behavior depends on terminal ownership and process group state.

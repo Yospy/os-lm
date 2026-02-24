@@ -1,0 +1,10 @@
+Process lifecycle on Unix systems starts with a parent process calling fork.
+The child inherits file descriptors, environment variables, and working directory.
+The child usually calls exec to replace its memory image with a new program.
+Parent and child run concurrently unless synchronization is introduced.
+A parent collects child exit status with wait or waitpid.
+If the parent does not wait, the child can remain as a zombie entry.
+The init or launchd process adopts orphans and eventually reaps them.
+Process groups support job control and signal fanout.
+Sessions organize login shells and their descendant jobs.
+Use ps with pid, ppid, pgid, and stat fields to inspect lifecycle state.

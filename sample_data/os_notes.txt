@@ -1,0 +1,4 @@
+An operating system manages processes, memory, filesystems, and device IO.
+A process has its own address space while threads share process memory.
+Schedulers can use round robin, priority queues, and preemption.
+Virtual memory maps pages from virtual addresses to physical frames.

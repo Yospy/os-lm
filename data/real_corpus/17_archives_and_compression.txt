@@ -1,0 +1,10 @@
+tar groups files into a sequential archive stream.
+Compression codecs such as gzip, bzip2, and xz reduce archive size.
+Create mode writes new archives from selected paths.
+Extract mode restores files with preserved metadata where possible.
+Listing mode inspects archive contents without extraction.
+Relative paths in archives avoid unsafe absolute extraction targets.
+Checksum verification detects corruption during transfer or storage.
+Streaming archives over ssh enables remote backup workflows.
+Exclude patterns omit build artifacts and transient caches.
+Restore drills are required to validate backup integrity.

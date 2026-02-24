@@ -1,0 +1,7 @@
+sources:
+  - name: os_notes
+    path: ./sample_data/os_notes.txt
+    license: CC-BY-4.0
+  - name: posix_cheatsheet
+    path: ./sample_data/posix_cheatsheet.txt
+    license: MIT

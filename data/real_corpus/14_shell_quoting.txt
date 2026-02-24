@@ -1,0 +1,10 @@
+Shell quoting controls expansion and word splitting behavior.
+Single quotes preserve literal text without interpolation.
+Double quotes preserve spacing but allow variable and command expansion.
+Unquoted variables may split on whitespace and glob characters.
+Backslash escapes one character in many shell contexts.
+Command substitution embeds stdout of a nested command.
+Array-safe patterns avoid lossy parsing of file names with spaces.
+Always quote variable expansions unless deliberate splitting is required.
+Here-doc delimiters can disable expansion when quoted.
+Correct quoting prevents injection and accidental argument corruption.

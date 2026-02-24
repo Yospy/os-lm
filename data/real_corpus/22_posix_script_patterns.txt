@@ -1,0 +1,10 @@
+Portable shell scripts avoid non-standard extensions where possible.
+Use command substitution with modern dollar-parentheses syntax.
+Quote positional parameters to preserve argument boundaries.
+Case statements are robust for option parsing in minimal environments.
+Test command supports file checks and string comparisons.
+Functions should avoid hidden global mutations unless documented.
+Temporary files require secure creation and cleanup traps.
+Avoid parsing ls output when direct glob or find primitives exist.
+Document required tools and minimum shell assumptions.
+Portability checks should run on multiple shell implementations.
